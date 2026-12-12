@@ -3,10 +3,13 @@
   "id": "nerfloottablesmod",
   "version": "${version}",
   "name": "Nerf Loot Tables Mod",
-  "description": "Rebalances loot in vanilla structure chests using custom loot tables",
+  "description": "Rebalances loot in vanilla structure chests using custom loot tables.",
   "authors": [
     "Rul"
   ],
+  "contact": {
+    "sources": "https://github.com/RulOfficial/nerf-loot-tables-mod"
+  },
   "icon": "assets/nerfloottablesmod/icon.png",
   "environment": "*",
   "depends": {
