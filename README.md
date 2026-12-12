@@ -1,6 +1,6 @@
 # Nerf Loot Tables Mod
 
-A Fabric mod that rebalances loot in vanilla structure chests using custom loot tables
+A Fabric mod that rebalances loot in vanilla structure chests using custom loot tables.
 
 ## Requirements
 
@@ -23,4 +23,4 @@ On Windows:
 gradlew.bat build
 ```
 
-Build output is written to `build/libs/`
+Build output is written to `build/libs/`.
