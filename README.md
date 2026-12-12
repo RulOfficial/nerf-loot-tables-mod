@@ -24,3 +24,7 @@ gradlew.bat build
 ```
 
 Build output is written to `build/libs/`.
+
+## License
+
+Licensed under [CC BY-NC-SA 4.0](LICENSE).
