@@ -4,7 +4,7 @@ A Fabric mod that rebalances loot in vanilla structure chests using custom loot 
 
 ## Requirements
 
-- Minecraft 1.21.4
+- Minecraft 1.21.1
 - Fabric Loader
 - Fabric API
 - Java 21 or later
