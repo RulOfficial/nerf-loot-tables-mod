@@ -7,6 +7,7 @@
   "authors": [
     "Rul"
   ],
+  "icon": "assets/nerfloottablesmod/icon.png",
   "environment": "*",
   "depends": {
     "fabricloader": ">=0.17.2",
