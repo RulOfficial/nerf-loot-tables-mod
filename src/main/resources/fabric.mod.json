@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "nerfloottablesmod",
+  "version": "${version}",
+  "name": "Nerf Loot Tables Mod",
+  "description": "Rebalances loot in vanilla structure chests using custom loot tables",
+  "authors": [
+    "Rul"
+  ],
+  "environment": "*",
+  "depends": {
+    "fabricloader": ">=0.17.2",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
